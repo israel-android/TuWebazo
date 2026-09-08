@@ -1831,7 +1831,12 @@ body.modal-open {
   .service-story-reverse {
     display: grid;
     grid-template-columns: 80px minmax(0, 1fr);
-    gap: 1rem;
+    grid-template-areas:
+      "media title"
+      "body body"
+      "cta cta";
+    column-gap: 1rem;
+    row-gap: 1rem;
     flex: initial;
     padding: 1rem;
     border: 1px solid var(--line);
@@ -1856,22 +1861,24 @@ body.modal-open {
   }
 
   .service-story-media {
+    grid-area: media;
     width: 80px;
     margin: 0;
   }
 
-  .service-story-content .eyebrow {
-    margin-bottom: 0.45rem;
-    font-size: 0.7rem;
+  .service-story-content {
+    display: contents;
   }
 
   .service-story-content h3 {
+    grid-area: title;
     margin-bottom: 0.55rem;
     font-size: 20px;
     line-height: 1.2;
   }
 
   .service-story-content > p:not(.eyebrow) {
+    grid-area: body;
     display: -webkit-box;
     overflow: hidden;
     -webkit-box-orient: vertical;
@@ -1881,6 +1888,7 @@ body.modal-open {
   }
 
   .service-story-cta {
+    grid-area: cta;
     margin-top: 24px;
     padding: 0.55rem 0.8rem;
     font-size: 0.82rem;
