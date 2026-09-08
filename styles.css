@@ -521,6 +521,72 @@ body.nav-open .menu-toggle span::after {
   font-weight: 700;
 }
 
+.service-story-list {
+  display: grid;
+  gap: 48px;
+}
+
+.service-story {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+  color: var(--ink);
+}
+
+.service-story-reverse {
+  grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+}
+
+.service-story-reverse .service-story-media {
+  order: 2;
+}
+
+.service-story-reverse .service-story-content {
+  order: 1;
+}
+
+.service-story-media {
+  width: min(100%, 330px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--orange-soft);
+}
+
+.service-story-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.service-story-content {
+  max-width: 620px;
+}
+
+.service-story-content .eyebrow {
+  margin-bottom: 0.75rem;
+}
+
+.service-story-content h3 {
+  max-width: 620px;
+  margin-bottom: 0.75rem;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+.service-story-content > p:not(.eyebrow) {
+  max-width: 600px;
+  color: var(--muted);
+}
+
+.service-story-content .service-card-link {
+  margin-top: 1.25rem;
+  padding-top: 0;
+}
+
 .service-detail-hero {
   padding: 48px 0;
   background: var(--warm);
@@ -1635,6 +1701,25 @@ body.modal-open {
 
   .hero-contact-option {
     min-height: 0;
+  }
+
+  .service-story,
+  .service-story-reverse {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .service-story-reverse .service-story-media,
+  .service-story-reverse .service-story-content {
+    order: initial;
+  }
+
+  .service-story-media {
+    width: min(72vw, 280px);
+  }
+
+  .service-story-content h3 {
+    font-size: 24px;
   }
 
   .local-section {
