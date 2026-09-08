@@ -209,7 +209,7 @@ body.nav-open .menu-toggle span::after {
   position: relative;
   overflow: hidden;
   background: var(--white);
-  padding: 1.75rem 0 3.25rem;
+  padding: 1.75rem 0 24px;
 }
 
 .hero-glow {
@@ -434,7 +434,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .section {
-  padding: 48px 0;
+  padding: 24px 0;
 }
 
 .section.alt {
@@ -595,7 +595,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .service-detail-hero {
-  padding: 48px 0;
+  padding: 24px 0;
   background: var(--warm);
 }
 
@@ -654,7 +654,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .service-detail-section {
-  padding: 48px 0;
+  padding: 24px 0;
 }
 
 .service-detail-section.alt {
@@ -752,7 +752,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .service-detail-cta {
-  padding: 48px 0;
+  padding: 24px 0;
   background: var(--ink);
   color: var(--white);
 }
@@ -1512,7 +1512,7 @@ body.modal-open {
 
 @media (min-width: 768px) {
   .hero {
-    padding: 1.5rem 0 2.5rem;
+    padding: 1.5rem 0 24px;
   }
 
   .hero-content {
@@ -1803,7 +1803,7 @@ body.modal-open {
   }
 
   .hero {
-    padding: 1.5rem 0 2.75rem;
+    padding: 1.5rem 0 24px;
   }
 
   .hero h1 {
@@ -1943,7 +1943,7 @@ body.modal-open {
   }
 
   .section {
-    padding: 48px 0;
+    padding: 24px 0;
   }
 
   .portfolio-card {
@@ -1992,7 +1992,7 @@ body.modal-open {
 
 @media (min-width: 1024px) {
   .hero {
-    padding: 1.5rem 0 2.5rem;
+    padding: 1.5rem 0 24px;
   }
 
   .hero-layout {
