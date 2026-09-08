@@ -33,7 +33,7 @@ if (navBackdrop) {
 }
 
 document.body.addEventListener("click", (event) => {
-  const legacyAuditLink = event.target.closest('a[href="/#auditoria"], a[href="/#contacto"]');
+  const legacyAuditLink = event.target.closest('a[href="/#auditoria"]');
   if (legacyAuditLink && !auditModal) {
     event.preventDefault();
     window.location.href = "/#auditoria-modal";

@@ -13,7 +13,9 @@ export default defineConfig({
         gimnasios: resolve(process.cwd(), "gimnasios/index.html"),
         clinicas: resolve(process.cwd(), "clinicas/index.html"),
         landingPages: resolve(process.cwd(), "landing-pages/index.html"),
-        disenadorWebMadrid: resolve(process.cwd(), "disenador-web-madrid/index.html")
+        disenadorWebMadrid: resolve(process.cwd(), "disenador-web-madrid/index.html"),
+        disenoWebAMedida: resolve(process.cwd(), "diseno-web-a-medida/index.html"),
+        redisenosWeb: resolve(process.cwd(), "redisenos-web/index.html")
       }
     }
   }
