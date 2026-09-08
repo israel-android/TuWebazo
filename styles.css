@@ -582,9 +582,10 @@ body.nav-open .menu-toggle span::after {
   color: var(--muted);
 }
 
-.service-story-content .service-card-link {
+.service-story-cta {
   margin-top: 1.25rem;
-  padding-top: 0;
+  padding: 0.7rem 1.15rem;
+  font-size: 0.9rem;
 }
 
 .service-detail-hero {
