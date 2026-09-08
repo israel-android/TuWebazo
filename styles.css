@@ -851,8 +851,8 @@ body.nav-open .menu-toggle span::after {
 
 .audit-layout {
   display: grid;
-  gap: 2.5rem;
-  align-items: center;
+  gap: 24px;
+  align-items: start;
 }
 
 .audit-section .eyebrow {
@@ -860,10 +860,15 @@ body.nav-open .menu-toggle span::after {
 }
 
 .audit-section h2 {
-  max-width: 18ch;
-  margin-bottom: 1rem;
+  grid-column: 1 / -1;
+  max-width: none;
+  margin-bottom: 0;
   font-size: 28px;
   line-height: 1.1;
+}
+
+.audit-copy {
+  min-width: 0;
 }
 
 .audit-lead {
@@ -1558,7 +1563,7 @@ body.modal-open {
   }
 
   .audit-layout {
-    gap: 2rem;
+    gap: 24px;
   }
 
   .audit-lead {
