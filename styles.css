@@ -1994,8 +1994,8 @@ body.modal-open {
   }
 
   #portfolio .section-head p {
-    max-width: 28ch;
-    margin-inline: auto;
+    max-width: none;
+    margin-inline: 0;
   }
 
   .whatsapp-float {
