@@ -1598,6 +1598,10 @@ body.modal-open {
 }
 
 @media (max-width: 767px) {
+  .btn {
+    width: 100%;
+  }
+
   .site-chrome {
     position: relative;
   }
