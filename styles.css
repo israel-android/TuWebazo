@@ -1829,8 +1829,10 @@ body.modal-open {
 
   .service-story,
   .service-story-reverse {
-    display: block;
-    flex: 0 0 min(80vw, 300px);
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 1rem;
+    flex: initial;
     padding: 1rem;
     border: 1px solid var(--line);
     border-radius: var(--radius-sm);
@@ -1845,20 +1847,17 @@ body.modal-open {
   }
 
   .service-story-list {
-    display: flex;
+    display: grid;
+    gap: 1rem;
     width: 100%;
     max-width: 100%;
-    padding-right: 0.5rem;
-    padding-bottom: 0.5rem;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: thin;
+    padding: 0;
+    overflow: visible;
   }
 
   .service-story-media {
-    width: 88px;
-    margin: 0 0 0.85rem;
+    width: 80px;
+    margin: 0;
   }
 
   .service-story-content .eyebrow {
@@ -1876,7 +1875,7 @@ body.modal-open {
     display: -webkit-box;
     overflow: hidden;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
+    -webkit-line-clamp: 2;
     font-size: 0.9rem;
     line-height: 1.5;
   }
