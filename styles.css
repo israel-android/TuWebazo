@@ -1706,8 +1706,14 @@ body.modal-open {
 
   .service-story,
   .service-story-reverse {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
+    display: block;
+    flex: 0 0 min(80vw, 300px);
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    box-shadow: var(--shadow-soft);
+    scroll-snap-align: start;
   }
 
   .service-story-reverse .service-story-media,
@@ -1715,12 +1721,48 @@ body.modal-open {
     order: initial;
   }
 
+  .service-story-list {
+    display: flex;
+    width: calc(100% + 1rem);
+    max-width: none;
+    margin-right: -1rem;
+    padding-right: 1rem;
+    padding-bottom: 0.5rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+  }
+
   .service-story-media {
-    width: min(72vw, 280px);
+    width: 88px;
+    margin: 0 0 0.85rem;
+  }
+
+  .service-story-content .eyebrow {
+    margin-bottom: 0.45rem;
+    font-size: 0.7rem;
   }
 
   .service-story-content h3 {
-    font-size: 24px;
+    margin-bottom: 0.55rem;
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  .service-story-content > p:not(.eyebrow) {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .service-story-cta {
+    margin-top: 0.9rem;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.82rem;
   }
 
   .local-section {
