@@ -1937,6 +1937,7 @@ body.modal-open {
     max-width: 100%;
     padding-right: 0.5rem;
     overflow-x: auto;
+    overflow-y: hidden;
     overscroll-behavior-x: contain;
     scroll-snap-type: x proximity;
     scrollbar-width: thin;
