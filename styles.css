@@ -1366,7 +1366,7 @@ body.modal-open {
   z-index: 50;
   width: 58px;
   height: 58px;
-  display: grid;
+  display: none;
   place-items: center;
   border-radius: 50%;
   background: #25d366;
@@ -1845,6 +1845,7 @@ body.modal-open {
   }
 
   .whatsapp-float {
+    display: grid;
     right: 1rem;
     bottom: 1rem;
     width: 54px;
