@@ -529,7 +529,7 @@ body.nav-open .menu-toggle span::after {
 
 .service-story-list {
   display: grid;
-  gap: 48px;
+  gap: 16px;
 }
 
 .service-story {
