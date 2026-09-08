@@ -1043,8 +1043,8 @@ body.nav-open .menu-toggle span::after {
 }
 
 .faq-answer {
-  max-width: 70ch;
-  padding: 0 2rem 1rem 0;
+  max-width: none;
+  padding: 0 0 1rem;
   color: var(--muted);
 }
 
