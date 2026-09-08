@@ -142,7 +142,7 @@
             <article class="hero-contact-option">
               <h2>Quiero una web nueva para mi negocio</h2>
               <p>Cuéntanos qué necesitas y diseñaremos una web a medida para tu proyecto.</p>
-              <a class="btn" href="#contacto">Quiero crear mi web</a>
+              <a class="btn contact-trigger" href="#contacto-modal">Quiero crear mi web</a>
             </article>
             <article class="hero-contact-option">
               <h2>Quiero mejorar mi web actual</h2>
@@ -328,6 +328,7 @@
       </div>
     </section>
 
+    <!-- Legacy inline contact section moved into the contact modal.
     <section class="section alt" id="contacto">
       <div class="wrap">
         <div class="section-head">
@@ -374,7 +375,7 @@
           </aside>
         </div>
       </div>
-    </section>
+    </section> -->
   </main>
 
   <div class="audit-modal" id="audit-modal" hidden>
@@ -406,6 +407,43 @@
           <button class="btn full" type="submit">Quiero mi revisión gratuita</button>
           <p class="form-status" id="audit-modal-form-status">Revisión preparada. Se abrirá tu email para enviarla.</p>
         </form>
+      </div>
+    </section>
+  </div>
+
+  <div class="audit-modal contact-modal" id="contact-modal" hidden>
+    <div class="audit-modal-backdrop" data-contact-modal-close></div>
+    <section class="audit-dialog contact-dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+      <button class="audit-modal-close" type="button" aria-label="Cerrar contacto" data-contact-modal-close>&times;</button>
+      <div class="audit-dialog-main">
+        <h2 id="contact-modal-title">Cuéntanos qué web necesitas.</h2>
+        <p class="audit-dialog-intro">Déjanos tus datos y te respondemos por email. También puedes escribirnos directamente por WhatsApp.</p>
+        <form class="form audit-modal-form" id="contact-modal-form" data-form-type="new-site">
+          <div class="form-row">
+            <label>
+              Nombre
+              <input type="text" name="nombre" required autocomplete="name">
+            </label>
+            <label>
+              Web actual (opcional)
+              <input type="url" name="web" placeholder="https://tuweb.com" autocomplete="url">
+            </label>
+          </div>
+          <label>
+            Email o WhatsApp
+            <input type="text" name="contacto" required placeholder="tu@email.com o 600 000 000" autocomplete="email">
+          </label>
+          <label>
+            ¿Qué necesitas?
+            <textarea name="problema" rows="4" required placeholder="Cuéntanos brevemente qué web quieres crear..."></textarea>
+          </label>
+          <button class="btn full" type="submit">Enviar por email</button>
+          <p class="form-status" id="contact-modal-form-status">Solicitud preparada. Se abrirá tu email para enviarla.</p>
+        </form>
+        <div class="contact-modal-options">
+          <a class="btn ghost whatsapp-btn" href="https://wa.me/34664417439?text=Hola%2C%20me%20interesa%20un%20proyecto%20web%20con%20TuWebazo." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+          <a class="contact-link" href="mailto:info@tuwebazo.com">info@tuwebazo.com</a>
+        </div>
       </div>
     </section>
   </div>

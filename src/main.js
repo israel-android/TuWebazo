@@ -3,9 +3,11 @@ document.documentElement.classList.add("js-reveal");
 const menuToggle = document.querySelector(".menu-toggle");
 const navBackdrop = document.querySelector(".nav-backdrop");
 const auditModal = document.getElementById("audit-modal");
+const contactModal = document.getElementById("contact-modal");
 const contactEmail = "info@tuwebazo.com";
 const yearEl = document.getElementById("year");
 let lastFocusedElement = null;
+let activeModal = null;
 
 if (yearEl) {
   yearEl.textContent = String(new Date().getFullYear());
@@ -40,28 +42,45 @@ document.body.addEventListener("click", (event) => {
     return;
   }
 
+  const legacyContactLink = event.target.closest('a[href="/#contacto"]');
+  if (legacyContactLink && !contactModal) {
+    event.preventDefault();
+    window.location.href = "/#contacto-modal";
+    return;
+  }
+
   const link = event.target.closest(".nav a");
   if (!link) return;
   setNavOpen(false);
 });
 
-function setAuditModalOpen(open) {
-  if (!auditModal) return;
+function setModalOpen(modal, open) {
+  if (!modal) return;
 
   if (open) {
     lastFocusedElement = document.activeElement;
-    auditModal.hidden = false;
+    activeModal = modal;
+    modal.hidden = false;
     document.body.classList.add("modal-open");
     window.requestAnimationFrame(() => {
-      auditModal.querySelector("input")?.focus();
+      modal.querySelector("input")?.focus();
     });
     return;
   }
 
-  auditModal.hidden = true;
-  document.body.classList.remove("modal-open");
+  modal.hidden = true;
+  if (activeModal === modal) activeModal = null;
+  if (!activeModal) document.body.classList.remove("modal-open");
   lastFocusedElement?.focus();
   lastFocusedElement = null;
+}
+
+function setAuditModalOpen(open) {
+  setModalOpen(auditModal, open);
+}
+
+function setContactModalOpen(open) {
+  setModalOpen(contactModal, open);
 }
 
 document.querySelectorAll(".audit-trigger").forEach((trigger) => {
@@ -76,8 +95,24 @@ auditModal?.querySelectorAll("[data-modal-close]").forEach((element) => {
   element.addEventListener("click", () => setAuditModalOpen(false));
 });
 
+document.querySelectorAll(".contact-trigger").forEach((trigger) => {
+  trigger.addEventListener("click", (event) => {
+    event.preventDefault();
+    setNavOpen(false);
+    setContactModalOpen(true);
+  });
+});
+
+contactModal?.querySelectorAll("[data-contact-modal-close]").forEach((element) => {
+  element.addEventListener("click", () => setContactModalOpen(false));
+});
+
 if (auditModal && window.location.hash === "#auditoria-modal") {
   setAuditModalOpen(true);
+}
+
+if (contactModal && window.location.hash === "#contacto-modal") {
+  setContactModalOpen(true);
 }
 
 document.addEventListener("keydown", (event) => {
@@ -85,8 +120,8 @@ document.addEventListener("keydown", (event) => {
   if (document.body.classList.contains("nav-open")) {
     setNavOpen(false);
   }
-  if (auditModal && !auditModal.hidden) {
-    setAuditModalOpen(false);
+  if (activeModal) {
+    setModalOpen(activeModal, false);
   }
 });
 
@@ -124,13 +159,14 @@ function initContactForm(formId, statusId) {
     event.preventDefault();
     if (formStatus) formStatus.classList.add("is-visible");
     const subject = encodeURIComponent(isNewSite ? "Nueva web para TuWebazo" : "Auditoría web gratuita para TuWebazo");
+    const problemLabel = isNewSite ? "Qué necesitas" : "Principal problema";
     const body = encodeURIComponent(
-      `Nombre: ${form.nombre.value}\nWeb actual: ${web.value}\nEmail o WhatsApp: ${contacto.value}\n\nPrincipal problema:\n${problema.value}`
+      `Nombre: ${form.nombre.value}\nWeb actual: ${web.value}\nEmail o WhatsApp: ${contacto.value}\n\n${problemLabel}:\n${problema.value}`
     );
     window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
   });
 }
 
 observeReveals();
-initContactForm("contact-form", "form-status");
 initContactForm("audit-modal-form", "audit-modal-form-status");
+initContactForm("contact-modal-form", "contact-modal-form-status");
