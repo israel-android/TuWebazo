@@ -119,6 +119,9 @@ textarea {
 }
 
 .nav-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
   background: var(--orange);
   color: var(--white) !important;
   padding: 0.55rem 1rem;
@@ -368,7 +371,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .hero-contact-option .btn {
-  margin-top: auto;
+  margin-top: 24px;
 }
 
 .cta-row {
@@ -384,7 +387,9 @@ body.nav-open .menu-toggle span::after {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  padding: 0.85rem 1.5rem;
+  height: 48px;
+  min-height: 48px;
+  padding: 0 1.5rem;
   border-radius: 999px;
   border: 0;
   background: var(--orange);
@@ -584,7 +589,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .service-story-cta {
-  margin-top: 1.25rem;
+  margin-top: 24px;
   padding: 0.7rem 1.15rem;
   font-size: 0.9rem;
 }
@@ -1291,14 +1296,15 @@ body.modal-open {
 }
 
 .audit-dialog .form .btn {
+  margin-top: 0.75rem;
   padding: 0.75rem 1.25rem;
 }
 
 .contact-modal-options {
   display: grid;
   gap: 0.75rem;
-  margin-top: 1rem;
-  padding-top: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
   border-top: 1px solid var(--line);
 }
 
@@ -1888,7 +1894,7 @@ body.modal-open {
   }
 
   .service-story-cta {
-    margin-top: 0.9rem;
+    margin-top: 24px;
     padding: 0.55rem 0.8rem;
     font-size: 0.82rem;
   }
