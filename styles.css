@@ -888,11 +888,6 @@ body.nav-open .menu-toggle span::after {
   min-width: 0;
 }
 
-.audit-layout > .audit-trigger {
-  grid-column: 1 / -1;
-  justify-self: start;
-}
-
 .audit-lead {
   max-width: 48ch;
   margin-bottom: 1.5rem;
@@ -1852,6 +1847,26 @@ body.modal-open {
 
   .hero-contact-option {
     min-height: 0;
+  }
+
+  .audit-copy {
+    display: contents;
+  }
+
+  .audit-copy > .audit-lead {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .audit-layout > .audit-points {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+
+  .audit-copy > .audit-trigger {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    justify-self: stretch;
   }
 
   .service-story,
