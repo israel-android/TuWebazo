@@ -1505,6 +1505,82 @@ body.modal-open {
 }
 
 @media (min-width: 768px) {
+  .hero {
+    padding: 1.5rem 0 2.5rem;
+  }
+
+  .hero-content {
+    gap: 0.75rem;
+  }
+
+  .hero-logo-background {
+    width: min(420px, 46vw);
+  }
+
+  .hero-lead {
+    font-size: 0.95rem;
+  }
+
+  .hero-contact-option {
+    min-height: 190px;
+    padding: 1rem;
+  }
+
+  .section-head {
+    margin-bottom: 2rem;
+  }
+
+  .section-head p {
+    font-size: 0.95rem;
+  }
+
+  .service-story {
+    gap: 3rem;
+  }
+
+  .service-story-media {
+    width: min(100%, 240px);
+  }
+
+  .service-story-content h3 {
+    font-size: 24px;
+  }
+
+  .service-story-content > p:not(.eyebrow) {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .audit-layout {
+    gap: 2rem;
+  }
+
+  .audit-lead {
+    font-size: 1rem;
+  }
+
+  .local-card {
+    min-height: 160px;
+    padding: 1rem;
+  }
+
+  .local-card h3 {
+    margin: 0.7rem 0 0.35rem;
+    font-size: 1rem;
+  }
+
+  .local-card p {
+    font-size: 0.84rem;
+  }
+
+  .portfolio-media img {
+    min-height: 220px;
+  }
+
+  .portfolio-body {
+    padding: 1.25rem;
+  }
+
   .local-page-hero-grid {
     grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.7fr);
   }
@@ -1867,7 +1943,7 @@ body.modal-open {
 
 @media (min-width: 1024px) {
   .hero {
-    padding: 2.75rem 0 4rem;
+    padding: 1.5rem 0 2.5rem;
   }
 
   .hero-layout {
