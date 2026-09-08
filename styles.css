@@ -534,14 +534,14 @@ body.nav-open .menu-toggle span::after {
 
 .service-story {
   display: grid;
-  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.2fr);
-  gap: clamp(2rem, 6vw, 5rem);
+  grid-template-columns: 125px minmax(0, 1fr);
+  gap: 24px;
   align-items: center;
   color: var(--ink);
 }
 
 .service-story-reverse {
-  grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+  grid-template-columns: minmax(0, 1fr) 125px;
 }
 
 .service-story-reverse .service-story-media {
@@ -553,7 +553,7 @@ body.nav-open .menu-toggle span::after {
 }
 
 .service-story-media {
-  width: min(100%, 330px);
+  width: 125px;
   aspect-ratio: 1;
   margin-inline: auto;
   overflow: hidden;
@@ -579,19 +579,24 @@ body.nav-open .menu-toggle span::after {
 .service-story-content h3 {
   max-width: 620px;
   margin-bottom: 0.75rem;
-  font-size: 28px;
-  line-height: 1.15;
+  font-size: 18px;
+  line-height: 1.3;
 }
 
 .service-story-content > p:not(.eyebrow) {
   max-width: 600px;
   color: var(--muted);
+  font-size: 18px;
+  line-height: 1.35;
 }
 
 .service-story-cta {
   margin-top: 24px;
-  padding: 0.7rem 1.15rem;
-  font-size: 0.9rem;
+  width: 200px;
+  height: 35px;
+  min-height: 35px;
+  padding: 0;
+  font-size: 14px;
 }
 
 .service-detail-hero {
@@ -1546,20 +1551,20 @@ body.modal-open {
   }
 
   .service-story {
-    gap: 3rem;
+    gap: 24px;
   }
 
   .service-story-media {
-    width: min(100%, 240px);
+    width: 125px;
   }
 
   .service-story-content h3 {
-    font-size: 24px;
+    font-size: 18px;
   }
 
   .service-story-content > p:not(.eyebrow) {
-    font-size: 0.95rem;
-    line-height: 1.5;
+    font-size: 18px;
+    line-height: 1.35;
   }
 
   .audit-layout {
@@ -1878,7 +1883,7 @@ body.modal-open {
   .service-story-content h3 {
     grid-area: title;
     margin-bottom: 0;
-    font-size: 20px;
+    font-size: 18px;
     line-height: 1.2;
   }
 
@@ -1888,14 +1893,17 @@ body.modal-open {
     overflow: hidden;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
-    font-size: 0.9rem;
-    line-height: 1.5;
+    font-size: 18px;
+    line-height: 1.35;
   }
 
   .service-story-cta {
     grid-area: cta;
     margin-top: 0;
-    padding: 0.55rem 0.8rem;
+    width: 100%;
+    height: 35px;
+    min-height: 35px;
+    padding: 0;
     font-size: 0.82rem;
   }
 
