@@ -1901,10 +1901,8 @@ body.modal-open {
 
   .service-story-content > p:not(.eyebrow) {
     grid-area: body;
-    display: -webkit-box;
-    overflow: hidden;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
+    display: block;
+    overflow: visible;
     font-size: 18px;
     line-height: 1.35;
   }
