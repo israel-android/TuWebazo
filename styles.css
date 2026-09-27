@@ -1956,17 +1956,7 @@ body.modal-open {
   }
 
   .hero-visual {
-    display: block;
-    width: 100%;
-    height: auto;
-    order: -1;
-  }
-
-  .hero-visual img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    max-height: none;
+    display: none;
   }
 
   .hero h1 {
