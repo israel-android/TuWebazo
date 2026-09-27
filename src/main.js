@@ -154,14 +154,25 @@ function initContactForm(formId, statusId) {
   const contacto = form.elements.namedItem("contacto");
   const problema = form.elements.namedItem("problema");
   const isNewSite = form.dataset.formType === "new-site";
+  const isCompact = form.dataset.compact === "true";
+
+  if (isCompact && contacto) {
+    contacto.addEventListener("input", () => {
+      const digits = contacto.value.replace(/\D/g, "").slice(0, 9);
+      contacto.value = digits && !/^[67]/.test(digits) ? "" : digits;
+    });
+  }
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (formStatus) formStatus.classList.add("is-visible");
     const subject = encodeURIComponent(isNewSite ? "Nueva web para TuWebazo" : "Auditoría web gratuita para TuWebazo");
     const problemLabel = isNewSite ? "Qué necesitas" : "Principal problema";
+    const details = isCompact
+      ? `Nombre: ${form.nombre.value}\nTeléfono: ${contacto.value}`
+      : `Nombre: ${form.nombre.value}\nWeb actual: ${web?.value || "No indicada"}\nEmail o WhatsApp: ${contacto.value}\n\n${problemLabel}:\n${problema?.value || "Pendiente de concretar"}`;
     const body = encodeURIComponent(
-      `Nombre: ${form.nombre.value}\nWeb actual: ${web.value}\nEmail o WhatsApp: ${contacto.value}\n\n${problemLabel}:\n${problema.value}`
+      details
     );
     window.location.href = `mailto:${contactEmail}?subject=${subject}&body=${body}`;
   });
@@ -170,3 +181,4 @@ function initContactForm(formId, statusId) {
 observeReveals();
 initContactForm("audit-modal-form", "audit-modal-form-status");
 initContactForm("contact-modal-form", "contact-modal-form-status");
+initContactForm("hero-contact-form", "hero-contact-form-status");
