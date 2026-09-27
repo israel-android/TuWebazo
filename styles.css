@@ -400,6 +400,10 @@ body.nav-open .menu-toggle span::after {
   transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease), opacity 0.2s var(--ease);
 }
 
+.hero-contact-option:first-child .btn {
+  background: #2563eb;
+}
+
 .btn:hover,
 .btn:focus-visible {
   transform: translateY(-2px);
