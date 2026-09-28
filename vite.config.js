@@ -15,7 +15,9 @@ export default defineConfig({
         landingPages: resolve(process.cwd(), "landing-pages/index.html"),
         disenadorWebMadrid: resolve(process.cwd(), "disenador-web-madrid/index.html"),
         disenoWebAMedida: resolve(process.cwd(), "diseno-web-a-medida/index.html"),
-        redisenosWeb: resolve(process.cwd(), "redisenos-web/index.html")
+        redisenosWeb: resolve(process.cwd(), "redisenos-web/index.html"),
+        preciosWeb: resolve(process.cwd(), "blog/cuanto-cuesta-una-pagina-web/index.html"),
+        casoCaballeroJudo: resolve(process.cwd(), "proyectos/caballero-judo/index.html")
       }
     }
   }
