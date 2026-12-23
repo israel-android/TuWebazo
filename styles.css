@@ -537,6 +537,20 @@ body.nav-open .menu-toggle span::after {
   box-shadow: none;
 }
 
+.btn-whatsapp {
+  background: #25d366;
+  color: var(--white);
+}
+
+.btn-whatsapp:hover,
+.btn-whatsapp:focus-visible {
+  box-shadow: 0 24px 40px rgba(37, 211, 102, 0.28);
+}
+
+.hero-copy .cta-row {
+  margin-top: 1.25rem;
+}
+
 .btn.full {
   width: 100%;
 }
