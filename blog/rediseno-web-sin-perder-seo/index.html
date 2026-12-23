@@ -41,7 +41,54 @@
       <p class="article-meta">TuWebazo · 23 de diciembre de 2026</p>
       <h1>Qué anotar antes de rediseñar si ya te encuentran</h1>
       <p class="lead">El diseño nuevo no es el riesgo. El riesgo es publicar otras direcciones y dejar las viejas en un error.</p>
-      <h2>Saca la lista de direcciones</h2><p>Exporta las URLs que reciben clics en Search Console y las que tienen enlaces desde fuera. Un QR impreso en una carta o en una furgoneta también cuenta, aunque Search Console no lo sepa: pregunta en el negocio qué se ha impreso.</p><h2>Decide el destino de cada una</h2><p>Se queda, se fusiona con otra o se redirige con un 301 a la página que de verdad corresponde. “Todo a la home” es una redirección perezosa: quien buscaba un servicio concreto aterriza en un eslogan. El criterio lo aplico en los <a href="/redisenos-web/">rediseños</a>.</p><h2>Después de publicar</h2><p>Revisa la cobertura en Search Console las semanas siguientes y corrige los 404 que aparezcan. Cambia también los enlaces internos. Una redirección arregla al visitante; un enlace interno viejo sigue pasando por el salto.</p>
+      <h2>Saca la lista de direcciones</h2>
+      <p>Exporta las URLs que reciben clics en Search Console y las que tienen enlaces desde fuera. Un QR impreso en una carta o en una furgoneta también cuenta, aunque Search Console no lo sepa: pregunta en el negocio qué se ha impreso.</p>
+      <p>Reúne la lista de varias fuentes, porque ninguna la tiene completa:</p>
+      <ul>
+        <li>El informe de rendimiento de Search Console, con las páginas que reciben clics.</li>
+        <li>La analítica: qué páginas visita la gente de verdad.</li>
+        <li>Un rastreo de la web actual con una herramienta como Screaming Frog (la versión gratuita llega hasta 500 URLs) para tener todas las direcciones existentes.</li>
+        <li>Los enlaces externos que aparecen en Search Console, para saber qué páginas enlazan otras webs.</li>
+        <li>Lo que está impreso o compartido: tarjetas, carteles, firmas de correo, ficha de Google, redes sociales.</li>
+      </ul>
+      <p>Pon todo en una hoja de cálculo con una fila por URL y estas columnas: dirección actual, clics, enlaces externos, destino nuevo y acción.</p>
+
+      <h2>Decide el destino de cada una</h2>
+      <p>Se queda, se fusiona con otra o se redirige con un 301 a la página que de verdad corresponde. “Todo a la home” es una redirección perezosa: quien buscaba un servicio concreto aterriza en un eslogan. El criterio lo aplico en los <a href="/redisenos-web/">rediseños</a>.</p>
+      <p>Algunas reglas que me sirven:</p>
+      <ul>
+        <li>Si una página recibe visitas y responde a lo que la gente busca, <strong>se conserva</strong>, con su dirección y, en lo posible, su título y su encabezado.</li>
+        <li>Si dos páginas hablan de lo mismo, se <strong>fusionan</strong> y la vieja redirige a la que sobrevive.</li>
+        <li>Si una página ya no tiene sentido (un producto que no vendes), redirige a la más cercana o, si no la hay, se deja como error 410 o 404 a propósito.</li>
+        <li>Cambiar el diseño no obliga a cambiar las direcciones. Si la estructura lo permite, déjalas como están.</li>
+      </ul>
+
+      <h2>Qué conservar del contenido</h2>
+      <p>No todo lo que se ve feo es lo que hay que tirar. Las páginas que posicionan lo hacen por su texto, no por su diseño. Antes de reescribir una página que recibe clics, apunta de qué habla, qué títulos tiene y qué preguntas responde. Si la nueva versión es mejor y mantiene eso, lo normal es que se mantenga. Si la reduces a dos frases y una foto, lo normal es que pierda.</p>
+
+      <h2>Antes de publicar</h2>
+      <ol>
+        <li><strong>Prueba en un entorno aparte,</strong> bloqueado para buscadores con <code>noindex</code>.</li>
+        <li><strong>Al publicar, quita ese bloqueo.</strong> Es el error más habitual: la web nueva sale con la instrucción de “no indexar” copiada del entorno de pruebas y desaparece de Google.</li>
+        <li>Comprueba que el archivo <code>robots.txt</code> de producción no es el de pruebas.</li>
+        <li>Prepara las redirecciones 301 de la hoja, de una en una, sin cadenas (A a B y B a C): cada dirección vieja salta directamente a su destino final.</li>
+        <li>Revisa que cada página nueva tiene su título, su descripción y su <code>canonical</code>.</li>
+        <li>Pasa por el formulario, el teléfono y el WhatsApp de cada página. Que funcionen.</li>
+        <li>Asegura que la analítica y el etiquetado están puestos desde el primer minuto.</li>
+        <li>Genera un sitemap nuevo con las direcciones definitivas.</li>
+      </ol>
+
+      <h2>El día de la publicación</h2>
+      <p>Publica en un momento tranquilo, no un viernes por la tarde. Después comprueba en el navegador que las direcciones viejas más importantes saltan al sitio correcto, envía el sitemap nuevo a Search Console y pide la inspección de la portada y de las páginas principales. Si cambias de dominio, usa además la herramienta de cambio de dirección de Search Console.</p>
+      <p>Una buena idea: no cambies todo a la vez. Si en la misma semana cambias el dominio, la estructura y los textos, y notas una bajada, no sabrás cuál fue la causa. Cuanto menos mezcles, más fácil es corregir.</p>
+
+      <h2>Después de publicar</h2>
+      <p>Revisa la cobertura en Search Console las semanas siguientes y corrige los 404 que aparezcan. Cambia también los enlaces internos. Una redirección arregla al visitante; un enlace interno viejo sigue pasando por el salto.</p>
+      <p>Es normal que haya movimiento en los resultados durante las primeras semanas: Google tiene que volver a rastrear y entender la web. Lo que no es normal es una caída fuerte y sostenida de las páginas que más visitas tenían. Si ocurre, mira primero lo básico: el bloqueo de indexación, las redirecciones que faltan y los títulos que han cambiado sin querer.</p>
+      <p>Ten un plan de vuelta atrás. Guarda una copia de la web antigua y de las reglas de redirección, para poder restaurar una página concreta si resulta que era importante.</p>
+
+      <h2>Cuándo no merece la pena conservar</h2>
+      <p>A veces la estructura vieja no da más de sí: páginas duplicadas, direcciones ilegibles, contenido que ya no es cierto. En ese caso se parte de cero, pero con la hoja de direcciones delante, y se redirige lo que tenga visitas o enlaces. Eso es lo que distingue un <a href="/diseno-web-a-medida/">proyecto nuevo</a> de un rediseño. Después, el trabajo continúa con el <a href="/posicionamiento-seo/">SEO</a>.</p>
     </div></article>
     
     <section class="section related"><div class="wrap"><h2>Te puede interesar</h2><ul class="related-list"><li><a href="/redisenos-web/">Rediseño<span>El servicio donde se aplica esta lista.</span></a></li><li><a href="/posicionamiento-seo/">SEO<span>Lo que sigue después de publicar el cambio.</span></a></li><li><a href="/diseno-web-a-medida/">Si no se puede salvar<span>A veces la estructura vieja no da más de sí.</span></a></li></ul></div></section>
