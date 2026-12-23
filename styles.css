@@ -243,7 +243,7 @@ body.nav-open .menu-toggle span::after {
 
 .hero-content {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(360px, 1.05fr);
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 22rem);
   align-items: start;
   text-align: left;
   width: 100%;
@@ -343,10 +343,10 @@ body.nav-open .menu-toggle span::after {
 
 .hero h1 {
   width: 100%;
-  max-width: none;
-  font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: 0;
+  max-width: 16ch;
+  font-size: clamp(2.3rem, 4.4vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
   line-height: 0.98;
 }
 
@@ -2459,5 +2459,157 @@ body.modal-open {
 @media (min-width: 768px) {
   #contacto .contact-layout {
     grid-template-columns: minmax(0, 34rem);
+  }
+}
+
+.hero-proof,
+.form-note {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.hero-proof a,
+.form-note a,
+.offer-list a,
+.link-row a,
+.proof-links a,
+.return-contact a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.hero-form {
+  margin-top: 0.25rem;
+}
+
+.plain-title {
+  margin-bottom: 0.25rem;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.offer-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.offer-list a {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--line);
+  color: inherit;
+}
+
+.offer-list li:last-child a {
+  border-bottom: 1px solid var(--line);
+}
+
+.offer-list strong {
+  font-family: "Iowan Old Style", Palatino, Georgia, serif;
+  font-size: 1.2rem;
+}
+
+.offer-list span {
+  color: var(--muted);
+}
+
+.proof {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.proof img {
+  width: 100%;
+  border: 1px solid var(--line);
+}
+
+.proof h2 {
+  margin-bottom: 0.4rem;
+  font-size: 2rem;
+}
+
+.proof p {
+  color: var(--muted);
+}
+
+.proof-links {
+  margin-top: 0.8rem;
+}
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.return-contact {
+  padding-bottom: 4rem;
+}
+
+.return-contact p {
+  max-width: 36rem;
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+.contact-dock {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 45;
+  display: none;
+  gap: 0.5rem;
+  padding: 0.65rem 0.75rem calc(0.65rem + env(safe-area-inset-bottom));
+  background: rgba(247, 244, 238, 0.96);
+  border-top: 1px solid var(--line);
+}
+
+.contact-dock a {
+  display: inline-flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-dock .btn {
+  flex: 1.4;
+  box-shadow: none;
+}
+
+body:has(.contact-dock) .whatsapp-float {
+  display: none;
+}
+
+@media (min-width: 800px) {
+  .proof {
+    grid-template-columns: minmax(0, 1.3fr) minmax(16rem, 0.7fr);
+  }
+}
+
+@media (max-width: 767px) {
+  #contacto.section.alt {
+    padding-bottom: 6.5rem;
+  }
+
+  .contact-dock {
+    display: flex;
+  }
+
+  .offer-list a {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .hero h1 {
+    max-width: none;
   }
 }
