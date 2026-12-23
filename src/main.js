@@ -35,20 +35,6 @@ if (navBackdrop) {
 }
 
 document.body.addEventListener("click", (event) => {
-  const legacyAuditLink = event.target.closest('a[href="/#auditoria"]');
-  if (legacyAuditLink && !auditModal) {
-    event.preventDefault();
-    window.location.href = "/#auditoria-modal";
-    return;
-  }
-
-  const legacyContactLink = event.target.closest('a[href="/#contacto"]');
-  if (legacyContactLink && !contactModal) {
-    event.preventDefault();
-    window.location.href = "/#contacto-modal";
-    return;
-  }
-
   const link = event.target.closest(".nav a");
   if (!link) return;
   setNavOpen(false);
@@ -154,14 +140,6 @@ function initContactForm(formId, statusId) {
   const contacto = form.elements.namedItem("contacto");
   const problema = form.elements.namedItem("problema");
   const isNewSite = form.dataset.formType === "new-site";
-  const isCompact = form.dataset.compact === "true";
-
-  if (isCompact && contacto) {
-    contacto.addEventListener("input", () => {
-      const digits = contacto.value.replace(/\D/g, "").slice(0, 9);
-      contacto.value = digits && !/^[67]/.test(digits) ? "" : digits;
-    });
-  }
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -182,3 +160,4 @@ observeReveals();
 initContactForm("audit-modal-form", "audit-modal-form-status");
 initContactForm("contact-modal-form", "contact-modal-form-status");
 initContactForm("hero-contact-form", "hero-contact-form-status");
+initContactForm("site-contact-form", "site-contact-form-status");
